@@ -1,0 +1,9 @@
+metric_type,proxy,pearson_r,pearson_p,spearman_r,spearman_p,accuracy,coefficient
+correlation,Q_tau_dyn,,,,,,
+correlation,Q_tau_baryon,,,,,,
+correlation,Q_tau_metal,,,,,,
+correlation,Q_tau_combined,,,,,,
+group_comparison,Q_tau_dyn,7.40786218938595,,,,,
+group_comparison,Q_tau_baryon,7446.823266236311,,,,,
+group_comparison,Q_tau_metal,1.03310319177962,,,,,
+group_comparison,Q_tau_combined,0.0685792329892787,,,,,

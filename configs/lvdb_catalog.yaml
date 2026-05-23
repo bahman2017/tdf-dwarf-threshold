@@ -1,0 +1,87 @@
+data:
+  input_csv: data/raw/lvdb_catalog.csv
+  mode: real
+  preserve_extra_columns: true
+  processed_csv: data/processed/lvdb_with_tau_proxy.csv
+
+ingestion:
+  enabled: true
+  format: csv
+  source_catalog: LVDB
+  mass_to_light_ratio: 1.0
+
+outputs:
+  figures_dir: outputs/figures
+  tables_dir: outputs/tables
+  reports_dir: outputs/reports
+  model_summary: outputs/tables/lvdb_model_summary.csv
+  report: outputs/reports/lvdb_replication_report.md
+
+tau_proxy:
+  weights:
+    Q_tau_dyn: 0.4
+    Q_tau_baryon: 0.35
+    Q_tau_metal: 0.25
+  min_radius_pc: 1.0
+
+analysis:
+  target_column: is_visible
+  proxy_columns:
+    - Q_tau_dyn
+    - Q_tau_baryon
+    - Q_tau_metal
+    - Q_tau_combined
+
+preprocessing:
+  drop_rows_missing:
+    - half_light_radius_pc
+    - velocity_dispersion_kms
+    - stellar_mass_msun
+
+structural_analysis:
+  enabled: true
+  structural_variables:
+    - metallicity_feh
+    - luminosity_lsun
+    - stellar_mass_msun
+    - velocity_dispersion_kms
+    - half_light_radius_pc
+  tau_proxies:
+    - Q_tau_dyn
+    - Q_tau_baryon
+    - Q_tau_metal
+    - Q_tau_combined
+  partial_tau_proxy: Q_tau_combined
+  partial_controls:
+    - stellar_mass_msun
+    - half_light_radius_pc
+  outputs:
+    structural_correlations: outputs/tables/lvdb_structural_tau_correlations.csv
+    partial_correlations: outputs/tables/lvdb_partial_tau_correlations.csv
+
+baseline_comparison:
+  enabled: true
+  output_table: outputs/tables/lvdb_baseline_vs_tau_models.csv
+
+residual_analysis:
+  enabled: false
+
+population_analysis:
+  enabled: false
+
+environment_analysis:
+  enabled: false
+
+orbit_analysis:
+  enabled: false
+
+orbit_robustness:
+  enabled: false
+
+replication:
+  enabled: true
+  reference_results_csv: outputs/tables/baseline_vs_tau_models.csv
+  primary_proxy: log_Q_tau_dyn
+  primary_family: dynamical_compactness
+  strong_threshold: -10
+  output_table: outputs/tables/replication_summary.csv

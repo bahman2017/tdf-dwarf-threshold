@@ -1,0 +1,10 @@
+criterion,family,model_id,is_primary,reference_delta_aic,reference_status,reference_n,lvdb_delta_aic,lvdb_status,lvdb_n,reference_discovery_signal,replication_outcome,strong_threshold,dwarf_only_verdict,unfiltered_lvdb_delta_aic,delta_aic_dwarf_minus_unfiltered
+primary_tau_dynamical_compactness,dynamical_compactness,baseline_plus_log_Q_tau_dyn,True,-24.893740231548975,strong,83,-41.61257607260126,strong,84,True,pass,-10.0,strong dwarf-only replication,-78.71932707935002,37.106751006748766
+secondary_dynamical_compactness_log_Q_tau_baryon,dynamical_compactness,baseline_plus_log_Q_tau_baryon,False,1.9999999999998863,fail,83,2.000000000000057,fail,84,False,fail,-10.0,,,
+secondary_dynamical_compactness_log_Q_tau_combined,dynamical_compactness,baseline_plus_log_Q_tau_combined,False,-26.533496997012776,strong,81,-282.77728658365896,strong,69,True,pass,-10.0,,,
+secondary_luminosity_metallicity_log_Q_tau_dyn,luminosity_metallicity,baseline_plus_log_Q_tau_dyn,False,-4.845129653840189,partial,81,1.5322044944200854,fail,69,True,fail,-10.0,,,
+secondary_luminosity_metallicity_log_Q_tau_baryon,luminosity_metallicity,baseline_plus_log_Q_tau_baryon,False,-0.3275410181578024,partial,81,1.8778322268135526,fail,69,True,fail,-10.0,,,
+secondary_luminosity_metallicity_log_Q_tau_combined,luminosity_metallicity,baseline_plus_log_Q_tau_combined,False,1.6459236602478595,fail,81,-3.7416863238074143,partial,69,False,fail,-10.0,,,
+secondary_mass_metallicity_log_Q_tau_dyn,mass_metallicity,baseline_plus_log_Q_tau_dyn,False,-4.845129653840189,partial,81,1.5322044944200854,fail,69,True,fail,-10.0,,,
+secondary_mass_metallicity_log_Q_tau_baryon,mass_metallicity,baseline_plus_log_Q_tau_baryon,False,-0.3275410181578024,partial,81,1.8778322268135526,fail,69,True,fail,-10.0,,,
+secondary_mass_metallicity_log_Q_tau_combined,mass_metallicity,baseline_plus_log_Q_tau_combined,False,1.6459236602478595,fail,81,-3.7416863238074143,partial,69,False,fail,-10.0,,,

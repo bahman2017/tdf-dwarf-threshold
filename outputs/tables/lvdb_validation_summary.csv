@@ -1,0 +1,7 @@
+metric,value,count
+total_rows,,1724
+rows_with_velocity_dispersion_kms,,182
+rows_with_half_light_radius_pc,,1289
+rows_with_luminosity_or_stellar_mass,,1519
+rows_usable_for_dynamical_compactness,,160
+status,ok,160

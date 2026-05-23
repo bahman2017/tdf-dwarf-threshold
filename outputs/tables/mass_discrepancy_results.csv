@@ -1,0 +1,7 @@
+dataset,family,model_id,target,features,is_baseline,n,r2,adj_r2,rmse,aic,delta_aic,loocv_r2
+LVDB,mass_discrepancy,baseline,log_mass_discrepancy,"log_stellar_mass_msun,log_half_light_radius_pc",True,84,0.8084148269367629,0.8036843288364361,0.3195055935930667,-185.68472366135515,0.0,0.7777672432343157
+LVDB,mass_discrepancy,tau_plus_Q_tau_dyn,log_mass_discrepancy,"log_stellar_mass_msun,log_half_light_radius_pc,log_Q_tau_dyn",False,84,1.0,1.0,5.453232915531442e-16,-5896.385680411143,-5710.700956749788,1.0
+LVDB,mass_discrepancy,tau_plus_environment,log_mass_discrepancy,"log_stellar_mass_msun,log_half_light_radius_pc,log_Q_tau_dyn,log_tidal_tau_proxy",False,50,1.0,1.0,6.817822555169268e-16,-3482.1821340463566,-3296.4974103850013,1.0
+McConnachie_2021_PUBLIC,mass_discrepancy,baseline,log_mass_discrepancy,"log_stellar_mass_msun,log_half_light_radius_pc",True,83,0.6730621544512232,0.6648887083125038,0.518697334882636,-102.96816612767071,0.0,0.638076053582946
+McConnachie_2021_PUBLIC,mass_discrepancy,tau_plus_Q_tau_dyn,log_mass_discrepancy,"log_stellar_mass_msun,log_half_light_radius_pc,log_Q_tau_dyn",False,83,0.9999999999999999,0.9999999999999999,9.911063694598392e-09,-3051.315950374977,-2948.347784247306,0.9999999999999999
+McConnachie_2021_PUBLIC,mass_discrepancy,tau_plus_environment,log_mass_discrepancy,"log_stellar_mass_msun,log_half_light_radius_pc,log_Q_tau_dyn,log_tidal_tau_proxy",False,54,0.9999999999999999,0.9999999999999999,9.178385398924917e-09,-1988.6927692673455,-1885.7246031396749,0.9999999999999999

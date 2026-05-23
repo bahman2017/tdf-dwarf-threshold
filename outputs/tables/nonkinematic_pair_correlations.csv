@@ -1,0 +1,3 @@
+dataset,match_type,n_pairs,pearson_r_abs_delta_tau_vs_metallicity,pearson_p,spearman_r,spearman_p
+LVDB,log_stellar_mass_msun,293,-0.2320225379067347,6.085796705655593e-05,-0.2387124356054814,3.651824336940177e-05
+McConnachie_2021_PUBLIC,log_stellar_mass_msun,300,0.18947979362964337,0.0009733708254514737,0.05426473480721251,0.3489338133938764

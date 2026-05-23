@@ -1,0 +1,168 @@
+dataset,galaxy_name,diversity_high_sigma_outlier,diversity_high_mass_discrepancy_outlier,diversity_tau_extreme_outlier
+LVDB,Antlia II,False,True,True
+LVDB,Aquarius II,False,False,False
+LVDB,Bootes I,False,False,False
+LVDB,Bootes II,True,True,True
+LVDB,Bootes III,False,True,True
+LVDB,Canes Venatici I,False,False,False
+LVDB,Canes Venatici II,False,False,False
+LVDB,Carina,False,False,False
+LVDB,Carina II,False,False,False
+LVDB,Centaurus I,False,False,False
+LVDB,Columba I,True,False,True
+LVDB,Coma Berenices,False,False,False
+LVDB,Crater II,True,False,False
+LVDB,Draco,False,False,False
+LVDB,Eridanus II,False,False,False
+LVDB,Eridanus IV,True,False,True
+LVDB,Fornax,False,False,False
+LVDB,Grus I,False,False,False
+LVDB,Hercules,True,True,True
+LVDB,Horologium I,True,False,False
+LVDB,Hydrus I,False,True,True
+LVDB,Leo I,False,True,True
+LVDB,Leo II,False,False,False
+LVDB,Leo IV,False,False,False
+LVDB,Leo V,False,True,True
+LVDB,Leo VI,False,False,False
+LVDB,LMC,False,False,False
+LVDB,Pegasus III,False,False,False
+LVDB,Pegasus IV,False,True,True
+LVDB,Pisces II,False,False,False
+LVDB,Reticulum II,False,False,False
+LVDB,Sagittarius,False,False,False
+LVDB,Sculptor,False,False,False
+LVDB,Sextans,False,False,False
+LVDB,SMC,False,False,True
+LVDB,Tucana II,False,False,True
+LVDB,Tucana IV,False,True,True
+LVDB,Ursa Major I,True,True,True
+LVDB,Ursa Major II,True,True,True
+LVDB,Ursa Minor,False,False,False
+LVDB,Andromeda I,False,False,False
+LVDB,Andromeda II,False,False,False
+LVDB,Andromeda III,False,False,False
+LVDB,Andromeda V,False,False,False
+LVDB,Andromeda VI,False,False,False
+LVDB,Andromeda VII,False,False,False
+LVDB,Andromeda IX,True,True,True
+LVDB,Andromeda X,False,False,False
+LVDB,Andromeda XI,True,False,False
+LVDB,Andromeda XIII,False,False,False
+LVDB,Andromeda XIV,False,False,False
+LVDB,Andromeda XV,True,False,False
+LVDB,Andromeda XVI,True,True,True
+LVDB,Andromeda XVII,True,True,True
+LVDB,Andromeda XVIII,False,False,False
+LVDB,Andromeda XIX,False,True,True
+LVDB,Andromeda XX,False,False,False
+LVDB,Andromeda XXI,False,False,False
+LVDB,Andromeda XXII,True,True,False
+LVDB,Andromeda XXIII,False,False,False
+LVDB,Andromeda XXV,True,False,False
+LVDB,Andromeda XXVI,True,True,True
+LVDB,Andromeda XXVII,True,True,True
+LVDB,Andromeda XXVIII,False,False,False
+LVDB,Andromeda XXIX,False,False,False
+LVDB,Cassiopeia II,True,True,True
+LVDB,Cassiopeia III,False,False,False
+LVDB,Lacerta I,False,False,False
+LVDB,LGS 3,False,False,False
+LVDB,M 32,True,False,False
+LVDB,Perseus I,True,True,False
+LVDB,Antlia B,False,False,False
+LVDB,Aquarius,False,False,False
+LVDB,Cetus,False,False,False
+LVDB,IC 1613,True,False,True
+LVDB,Leo A,False,False,False
+LVDB,Leo T,False,False,False
+LVDB,Pegasus dIrr,False,False,False
+LVDB,Phoenix,False,False,False
+LVDB,Sagittarius dIrr,False,False,False
+LVDB,Tucana,False,False,False
+LVDB,WLM,False,False,False
+LVDB,Fluffy,False,True,True
+LVDB,KDG 64,False,False,True
+McConnachie_2021_PUBLIC,Grus1,True,True,True
+McConnachie_2021_PUBLIC,Horologium1,False,False,False
+McConnachie_2021_PUBLIC,Pegasus3,False,False,False
+McConnachie_2021_PUBLIC,Phoenix2,True,True,True
+McConnachie_2021_PUBLIC,Reticulum2,False,False,True
+McConnachie_2021_PUBLIC,Sagittarius2,False,True,True
+McConnachie_2021_PUBLIC,Tucana3,True,True,False
+McConnachie_2021_PUBLIC,Tucana4,False,False,True
+McConnachie_2021_PUBLIC,AndromedaI,False,False,False
+McConnachie_2021_PUBLIC,AndromedaII,False,False,False
+McConnachie_2021_PUBLIC,AndromedaIII,False,False,False
+McConnachie_2021_PUBLIC,AndromedaIX,False,True,True
+McConnachie_2021_PUBLIC,AndromedaV,False,False,False
+McConnachie_2021_PUBLIC,AndromedaVI,False,False,False
+McConnachie_2021_PUBLIC,AndromedaVII,False,False,False
+McConnachie_2021_PUBLIC,AndromedaX,False,False,False
+McConnachie_2021_PUBLIC,AndromedaXI,False,False,False
+McConnachie_2021_PUBLIC,AndromedaXII,True,False,False
+McConnachie_2021_PUBLIC,AndromedaXIII,False,False,False
+McConnachie_2021_PUBLIC,AndromedaXIV,False,False,False
+McConnachie_2021_PUBLIC,AndromedaXIX,False,False,False
+McConnachie_2021_PUBLIC,AndromedaXV,True,True,True
+McConnachie_2021_PUBLIC,AndromedaXVI,True,True,True
+McConnachie_2021_PUBLIC,AndromedaXVII,True,True,True
+McConnachie_2021_PUBLIC,AndromedaXVIII,False,False,False
+McConnachie_2021_PUBLIC,AndromedaXX,False,False,False
+McConnachie_2021_PUBLIC,AndromedaXXI,True,False,False
+McConnachie_2021_PUBLIC,AndromedaXXII,True,False,False
+McConnachie_2021_PUBLIC,AndromedaXXIII,False,False,False
+McConnachie_2021_PUBLIC,AndromedaXXIX,False,False,False
+McConnachie_2021_PUBLIC,AndromedaXXV,True,True,False
+McConnachie_2021_PUBLIC,AndromedaXXVI,False,False,False
+McConnachie_2021_PUBLIC,AndromedaXXVII,True,True,True
+McConnachie_2021_PUBLIC,AndromedaXXVIII,False,False,False
+McConnachie_2021_PUBLIC,AndromedaXXX,True,True,True
+McConnachie_2021_PUBLIC,Antlia2,False,True,True
+McConnachie_2021_PUBLIC,Aquarius,False,False,False
+McConnachie_2021_PUBLIC,Aquarius2,False,False,False
+McConnachie_2021_PUBLIC,Bootes(1),True,False,True
+McConnachie_2021_PUBLIC,Bootes2,True,True,True
+McConnachie_2021_PUBLIC,CanesVenatici(1),False,False,False
+McConnachie_2021_PUBLIC,CanesVenatici2,False,False,False
+McConnachie_2021_PUBLIC,Carina,False,False,False
+McConnachie_2021_PUBLIC,Carina2,False,False,False
+McConnachie_2021_PUBLIC,Carina3,True,False,True
+McConnachie_2021_PUBLIC,Cetus,False,False,False
+McConnachie_2021_PUBLIC,ComaBerenices,False,False,False
+McConnachie_2021_PUBLIC,Crater2,True,False,False
+McConnachie_2021_PUBLIC,Draco,False,False,False
+McConnachie_2021_PUBLIC,Eridanus2,False,False,False
+McConnachie_2021_PUBLIC,Fornax,False,False,False
+McConnachie_2021_PUBLIC,Hercules,False,False,False
+McConnachie_2021_PUBLIC,Hydrus1,False,True,True
+McConnachie_2021_PUBLIC,IC1613,False,False,False
+McConnachie_2021_PUBLIC,LGS3,False,False,False
+McConnachie_2021_PUBLIC,Leo1,False,False,False
+McConnachie_2021_PUBLIC,Leo2,False,False,False
+McConnachie_2021_PUBLIC,Leo4,False,False,False
+McConnachie_2021_PUBLIC,Leo5,False,False,False
+McConnachie_2021_PUBLIC,LeoA,False,False,True
+McConnachie_2021_PUBLIC,LeoT,False,False,False
+McConnachie_2021_PUBLIC,M32,True,False,False
+McConnachie_2021_PUBLIC,NGC147,False,False,False
+McConnachie_2021_PUBLIC,NGC185,False,False,False
+McConnachie_2021_PUBLIC,NGC205,True,False,False
+McConnachie_2021_PUBLIC,NGC6822,False,False,True
+McConnachie_2021_PUBLIC,PegasusdIrr,False,False,False
+McConnachie_2021_PUBLIC,Phoenix,False,False,False
+McConnachie_2021_PUBLIC,Pisces2,False,False,False
+McConnachie_2021_PUBLIC,SagittariusdSph,False,False,True
+McConnachie_2021_PUBLIC,Sculptor,False,False,False
+McConnachie_2021_PUBLIC,Segue(1),False,False,True
+McConnachie_2021_PUBLIC,Segue2,False,False,False
+McConnachie_2021_PUBLIC,Sextans(1),False,False,False
+McConnachie_2021_PUBLIC,SextansB,True,True,False
+McConnachie_2021_PUBLIC,Tucana,True,True,True
+McConnachie_2021_PUBLIC,Tucana2,True,True,True
+McConnachie_2021_PUBLIC,UGC4879,False,True,True
+McConnachie_2021_PUBLIC,UrsaMajor(1),False,True,True
+McConnachie_2021_PUBLIC,UrsaMajor2,False,True,True
+McConnachie_2021_PUBLIC,UrsaMinor,False,False,False
+McConnachie_2021_PUBLIC,WLM,False,True,True
+McConnachie_2021_PUBLIC,Willman1,False,False,False

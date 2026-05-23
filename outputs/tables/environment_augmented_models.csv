@@ -1,0 +1,10 @@
+family,model_id,target,features,n,r2,adj_r2,rmse,aic,model_type,delta_aic_vs_baseline
+mass_metallicity,baseline,metallicity_feh,log_stellar_mass_msun,81,0.6262799439107883,0.6215493102894059,0.30053723741770155,-190.75374554717814,baseline,0.0
+mass_metallicity,baseline_plus_log_Q_tau_dyn,metallicity_feh,"log_stellar_mass_msun,log_Q_tau_dyn",81,0.6565645311156112,0.647758493451909,0.2881029200957941,-195.59887520101833,tau_only,-4.845129653840189
+mass_metallicity,baseline_plus_log_Q_tau_dyn_plus_environment,metallicity_feh,"log_stellar_mass_msun,log_Q_tau_dyn,log_tidal_tau_proxy",53,0.6983789102214535,0.6799123128880731,0.228849225234816,-148.31734112014445,tau_plus_environment,42.43640442703369
+luminosity_metallicity,baseline,metallicity_feh,log_luminosity_lsun,81,0.6262799439107883,0.6215493102894059,0.30053723741770155,-190.75374554717814,baseline,0.0
+luminosity_metallicity,baseline_plus_log_Q_tau_dyn,metallicity_feh,"log_luminosity_lsun,log_Q_tau_dyn",81,0.6565645311156112,0.647758493451909,0.2881029200957941,-195.59887520101833,tau_only,-4.845129653840189
+luminosity_metallicity,baseline_plus_log_Q_tau_dyn_plus_environment,metallicity_feh,"log_luminosity_lsun,log_Q_tau_dyn,log_tidal_tau_proxy",53,0.6983789102214535,0.6799123128880731,0.228849225234816,-148.31734112014445,tau_plus_environment,42.43640442703369
+dynamical_compactness,baseline,velocity_dispersion_kms,"log_stellar_mass_msun,log_half_light_radius_pc",83,0.44002360283561137,0.4260241929065016,7.897855352041225,349.0541471998658,baseline,0.0
+dynamical_compactness,baseline_plus_log_Q_tau_combined,velocity_dispersion_kms,"log_stellar_mass_msun,log_half_light_radius_pc,log_Q_tau_combined",81,0.5742543020162887,0.5576668072896506,6.969095842688435,322.520650202853,tau_only,-26.533496997012776
+dynamical_compactness,baseline_plus_log_Q_tau_combined_plus_environment,velocity_dispersion_kms,"log_stellar_mass_msun,log_half_light_radius_pc,log_Q_tau_combined,log_tidal_tau_proxy",53,0.7239427907558194,0.7009380233188043,6.29840319845727,205.07139091511073,tau_plus_environment,-143.98275628475506

@@ -1,0 +1,11 @@
+metric,value,count
+total_original_rows,,1724
+rows_removed,,1640
+final_dwarf_rows,,84
+dynamical_compactness_usable_all,,160
+dynamical_compactness_usable_dwarf_only,,84
+exclusion_reason,name_cluster_like,558
+exclusion_reason,object_type_cluster,554
+exclusion_reason,half_light_radius_below_20pc,403
+exclusion_reason,luminosity_below_1e3,57
+exclusion_reason,stellar_mass_below_1e3,57

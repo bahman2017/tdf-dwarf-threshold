@@ -1,0 +1,31 @@
+data:
+  input_csv: data/raw/sample_dwarfs.csv
+  processed_csv: data/processed/dwarfs_with_tau_proxy.csv
+
+outputs:
+  figures_dir: outputs/figures
+  tables_dir: outputs/tables
+  reports_dir: outputs/reports
+  model_summary: outputs/tables/model_summary.csv
+  report: outputs/reports/tdf_dwarf_threshold_report.md
+
+tau_proxy:
+  weights:
+    Q_tau_dyn: 0.4
+    Q_tau_baryon: 0.35
+    Q_tau_metal: 0.25
+  min_radius_pc: 1.0  # floor to avoid division by zero
+
+analysis:
+  target_column: is_visible
+  proxy_columns:
+    - Q_tau_dyn
+    - Q_tau_baryon
+    - Q_tau_metal
+    - Q_tau_combined
+
+preprocessing:
+  drop_rows_missing:
+    - half_light_radius_pc
+    - velocity_dispersion_kms
+    - stellar_mass_msun

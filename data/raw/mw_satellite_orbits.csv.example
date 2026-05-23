@@ -1,0 +1,6 @@
+galaxy_name,galactocentric_distance_kpc,pericenter_kpc,apocenter_kpc,eccentricity,proper_motion_quality,orbit_source
+Draco,75.857780,45,108,0.41,high,"Li et al. 2021, ApJ 916, 8, Table 4 PEHM (Gaia EDR3)"
+Sculptor,85.901350,54,107,0.32,high,"Li et al. 2021, ApJ 916, 8, Table 4 PEHM (Gaia EDR3)"
+Fornax,147.231320,69,147,0.36,high,"Li et al. 2021, ApJ 916, 8, Table 4 PEHM (Gaia EDR3)"
+Segue(1),22.908659,21,58,0.47,medium,"Li et al. 2021, ApJ 916, 8, Table 4 PEHM (Gaia EDR3)"
+Bootes(1),66.374310,49,97,0.33,high,"Li et al. 2021, ApJ 916, 8, Table 4 PEHM (Gaia EDR3)"

@@ -1,0 +1,13 @@
+family,model_id,target,features,is_baseline,n,r2,adj_r2,rmse,aic,delta_aic,loocv_r2
+mass_metallicity,baseline,metallicity_feh,log_stellar_mass_msun,True,141,0.26747964186000406,0.2622097112259034,0.5530047039776791,-163.05363348043883,0.0,
+luminosity_metallicity,baseline,metallicity_feh,log_luminosity_lsun,True,141,0.26747964186000406,0.2622097112259034,0.5530047039776791,-163.05363348043883,0.0,
+dynamical_compactness,baseline,velocity_dispersion_kms,"log_stellar_mass_msun,log_half_light_radius_pc",True,160,0.3715408635811057,0.3635350147095274,7.058146170000104,631.3383791588676,0.0,
+mass_metallicity,baseline_plus_log_Q_tau_dyn,metallicity_feh,"log_stellar_mass_msun,log_Q_tau_dyn",False,141,0.3713685725956746,0.3622579721985104,0.5122913471868109,-182.61902148308727,-19.565388002648433,
+mass_metallicity,baseline_plus_log_Q_tau_baryon,metallicity_feh,"log_stellar_mass_msun,log_Q_tau_baryon",False,141,0.43756509621933826,0.4294138657297635,0.4845684211896659,-198.3080517513802,-35.25441827094136,
+mass_metallicity,baseline_plus_log_Q_tau_combined,metallicity_feh,"log_stellar_mass_msun,log_Q_tau_combined",False,141,0.34717020949004707,0.3377089081783087,0.5220582438795786,-177.29326556096848,-14.239632080529645,
+luminosity_metallicity,baseline_plus_log_Q_tau_dyn,metallicity_feh,"log_luminosity_lsun,log_Q_tau_dyn",False,141,0.3713685725956746,0.3622579721985104,0.5122913471868109,-182.61902148308727,-19.565388002648433,
+luminosity_metallicity,baseline_plus_log_Q_tau_baryon,metallicity_feh,"log_luminosity_lsun,log_Q_tau_baryon",False,141,0.43756509621933826,0.4294138657297635,0.4845684211896659,-198.3080517513802,-35.25441827094136,
+luminosity_metallicity,baseline_plus_log_Q_tau_combined,metallicity_feh,"log_luminosity_lsun,log_Q_tau_combined",False,141,0.34717020949004707,0.3377089081783087,0.5220582438795786,-177.29326556096848,-14.239632080529645,
+dynamical_compactness,baseline_plus_log_Q_tau_dyn,velocity_dispersion_kms,"log_stellar_mass_msun,log_half_light_radius_pc,log_Q_tau_dyn",False,160,0.6205301245754149,0.6132326269710959,5.484547199147791,552.6190520795176,-78.71932707935002,
+dynamical_compactness,baseline_plus_log_Q_tau_baryon,velocity_dispersion_kms,"log_stellar_mass_msun,log_half_light_radius_pc,log_Q_tau_baryon",False,160,0.3715408635811057,0.35945511095766547,7.058146170000104,633.3383791588676,2.0,
+dynamical_compactness,baseline_plus_log_Q_tau_combined,velocity_dispersion_kms,"log_stellar_mass_msun,log_half_light_radius_pc,log_Q_tau_combined",False,141,0.6954590861977312,0.688790307063375,2.7720188407630655,295.52039762888995,-335.81798152997766,

@@ -1,0 +1,6 @@
+dataset,family,control_name,control_column,random_power_ab,delta_aic,real_tau_delta_aic,delta_aic_minus_tau,beats_tau,n
+McConnachie_2021_PUBLIC,dynamical_compactness,sigma_over_R,ctrl_sigma_over_R,,-24.89374023154903,-24.893740231548975,-5.684341886080802e-14,True,83
+McConnachie_2021_PUBLIC,dynamical_compactness,sigma_times_R,ctrl_sigma_times_R,,-24.893740231548975,-24.893740231548975,0.0,False,83
+McConnachie_2021_PUBLIC,dynamical_compactness,mass_over_R,ctrl_mass_over_R,,2.0,-24.893740231548975,26.893740231548975,False,83
+McConnachie_2021_PUBLIC,dynamical_compactness,luminosity_over_R,ctrl_luminosity_over_R,,2.0,-24.893740231548975,26.893740231548975,False,83
+McConnachie_2021_PUBLIC,dynamical_compactness,random_power_proxy,ctrl_random_power,"a=0.368,b=0.774",-24.893738319274973,-24.893740231548975,1.9122740013699513e-06,False,83

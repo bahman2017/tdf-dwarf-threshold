@@ -1,0 +1,2 @@
+galaxy_name,distance_kpc,luminosity_lsun,abs_mag_v,stellar_mass_msun,half_light_radius_pc,velocity_dispersion_kms,metallicity_feh,type,star_formation_age_gyr,is_visible,notes
+ExampleDwarf,100.0,1000000.0,-10.0,1000000.0,200.0,8.5,-2.0,dwarf_galaxy,,True,LVDB export; replace with real rows

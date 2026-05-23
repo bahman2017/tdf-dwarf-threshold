@@ -1,0 +1,35 @@
+dataset,test_name,tau_proxy,statistic,value,p_value,notes
+LVDB,kde_density_peak,Q_tau_dyn,kde_peak_x,0.1235176921371961,,KDE mode along Q_tau
+LVDB,kde_low_high_density_ratio,Q_tau_dyn,ratio,5.047041989214229,,Mean KDE density below vs above median Q_tau
+LVDB,variance_increase_low_q_regime,Q_tau_dyn,variance_ratio_below_p25_over_above_p75,0.3003549978578686,0.8345046614888972,Low-τ (≤p25) vs high-τ (≥p75) |baseline residual|
+LVDB,clustering_near_percentile_boundary,Q_tau_dyn,count_pct_0_10,5.0,,"Galaxies with τ percentile in (0.0, 0.1]"
+LVDB,clustering_near_percentile_boundary,Q_tau_dyn,count_pct_10_25,13.0,,"Galaxies with τ percentile in (0.1, 0.25]"
+LVDB,clustering_near_percentile_boundary,Q_tau_dyn,count_pct_25_50,20.0,,"Galaxies with τ percentile in (0.25, 0.5]"
+LVDB,quantile_transition_abs_residual,Q_tau_dyn,mean_below_p10,3.5919405317597013,0.8079363902502051,threshold_q=0.0479
+LVDB,quantile_transition_abs_residual,Q_tau_dyn,variance_ratio_below_p10,0.8891032476582575,0.8079363902502051,"n_below=7, n_above=62"
+LVDB,quantile_transition_abs_residual,Q_tau_dyn,mean_below_p25,4.103775671488256,0.1024674285068796,threshold_q=0.08031
+LVDB,quantile_transition_abs_residual,Q_tau_dyn,variance_ratio_below_p25,0.668912457430445,0.1024674285068796,"n_below=18, n_above=51"
+LVDB,quantile_transition_abs_residual,Q_tau_dyn,mean_below_p33,3.672604901859129,0.3695035054609386,threshold_q=0.09733
+LVDB,quantile_transition_abs_residual,Q_tau_dyn,variance_ratio_below_p33,0.6356284408410404,0.3695035054609386,"n_below=23, n_above=46"
+LVDB,quantile_transition_abs_residual,Q_tau_dyn,mean_below_p50,3.488316921404595,0.3842052938109463,threshold_q=0.1455
+LVDB,quantile_transition_abs_residual,Q_tau_dyn,variance_ratio_below_p50,0.4528080847206658,0.3842052938109463,"n_below=35, n_above=34"
+LVDB,piecewise_vs_single_line,Q_tau_dyn,delta_aic_piecewise_minus_single,-6.968216252518204,,threshold_x=0.1937; slope_below=-8.208; slope_above=11.98
+LVDB,piecewise_vs_single_line,Q_tau_dyn,aic_single,146.62142386325465,,OLS on |baseline residual| vs Q_tau
+LVDB,fragile_fraction_low_tau,Q_tau_dyn,fraction_fragile_below_p25,0.3888888888888889,,Fragile systems in low-τ tail
+McConnachie_2021_PUBLIC,kde_density_peak,Q_tau_dyn,kde_peak_x,0.00022705063090380868,,KDE mode along Q_tau
+McConnachie_2021_PUBLIC,kde_low_high_density_ratio,Q_tau_dyn,ratio,17.500142779561358,,Mean KDE density below vs above median Q_tau
+McConnachie_2021_PUBLIC,variance_increase_low_q_regime,Q_tau_dyn,variance_ratio_below_p25_over_above_p75,0.057413574837007327,0.7557428276359095,Low-τ (≤p25) vs high-τ (≥p75) |baseline residual|
+McConnachie_2021_PUBLIC,clustering_near_percentile_boundary,Q_tau_dyn,count_pct_0_10,8.0,,"Galaxies with τ percentile in (0.0, 0.1]"
+McConnachie_2021_PUBLIC,clustering_near_percentile_boundary,Q_tau_dyn,count_pct_10_25,12.0,,"Galaxies with τ percentile in (0.1, 0.25]"
+McConnachie_2021_PUBLIC,clustering_near_percentile_boundary,Q_tau_dyn,count_pct_25_50,20.0,,"Galaxies with τ percentile in (0.25, 0.5]"
+McConnachie_2021_PUBLIC,quantile_transition_abs_residual,Q_tau_dyn,mean_below_p10,3.1079256679756444,0.5328542932173906,threshold_q=0.03115
+McConnachie_2021_PUBLIC,quantile_transition_abs_residual,Q_tau_dyn,variance_ratio_below_p10,0.1872488620176235,0.5328542932173906,"n_below=9, n_above=72"
+McConnachie_2021_PUBLIC,quantile_transition_abs_residual,Q_tau_dyn,mean_below_p25,3.4402632545741363,0.6703322698390878,threshold_q=0.09304
+McConnachie_2021_PUBLIC,quantile_transition_abs_residual,Q_tau_dyn,variance_ratio_below_p25,0.15319767825256803,0.6703322698390878,"n_below=21, n_above=60"
+McConnachie_2021_PUBLIC,quantile_transition_abs_residual,Q_tau_dyn,mean_below_p33,3.618558700220559,0.9162212441995877,threshold_q=0.1283
+McConnachie_2021_PUBLIC,quantile_transition_abs_residual,Q_tau_dyn,variance_ratio_below_p33,0.15293267241739741,0.9162212441995877,"n_below=27, n_above=54"
+McConnachie_2021_PUBLIC,quantile_transition_abs_residual,Q_tau_dyn,mean_below_p50,3.5882394404126177,0.9660934524020232,threshold_q=0.2111
+McConnachie_2021_PUBLIC,quantile_transition_abs_residual,Q_tau_dyn,variance_ratio_below_p50,0.10206819984595554,0.9660934524020232,"n_below=41, n_above=40"
+McConnachie_2021_PUBLIC,piecewise_vs_single_line,Q_tau_dyn,delta_aic_piecewise_minus_single,3.0326156952315557,,threshold_x=0.05177; slope_below=-51.97; slope_above=0.6733
+McConnachie_2021_PUBLIC,piecewise_vs_single_line,Q_tau_dyn,aic_single,185.08556405319928,,OLS on |baseline residual| vs Q_tau
+McConnachie_2021_PUBLIC,fragile_fraction_low_tau,Q_tau_dyn,fraction_fragile_below_p25,0.3,,Fragile systems in low-τ tail

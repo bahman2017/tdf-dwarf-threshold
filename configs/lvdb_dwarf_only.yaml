@@ -1,0 +1,166 @@
+data:
+  input_csv: data/raw/lvdb_catalog.csv
+  mode: real
+  preserve_extra_columns: true
+  processed_csv: data/processed/lvdb_dwarf_only_with_tau_proxy.csv
+
+ingestion:
+  enabled: true
+  format: csv
+  source_catalog: LVDB
+  mass_to_light_ratio: 1.0
+
+filters:
+  dwarf_only: true
+  filter_summary_table: outputs/tables/lvdb_dwarf_filter_summary.csv
+
+outputs:
+  figures_dir: outputs/figures
+  tables_dir: outputs/tables
+  reports_dir: outputs/reports
+  model_summary: outputs/tables/lvdb_dwarf_only_model_summary.csv
+  report: outputs/reports/lvdb_dwarf_only_report.md
+
+tau_proxy:
+  weights:
+    Q_tau_dyn: 0.4
+    Q_tau_baryon: 0.35
+    Q_tau_metal: 0.25
+  min_radius_pc: 1.0
+
+analysis:
+  target_column: is_visible
+  proxy_columns:
+    - Q_tau_dyn
+    - Q_tau_baryon
+    - Q_tau_metal
+    - Q_tau_combined
+
+preprocessing:
+  drop_rows_missing:
+    - half_light_radius_pc
+    - velocity_dispersion_kms
+    - stellar_mass_msun
+
+structural_analysis:
+  enabled: true
+  structural_variables:
+    - metallicity_feh
+    - luminosity_lsun
+    - stellar_mass_msun
+    - velocity_dispersion_kms
+    - half_light_radius_pc
+  tau_proxies:
+    - Q_tau_dyn
+    - Q_tau_baryon
+    - Q_tau_metal
+    - Q_tau_combined
+  partial_tau_proxy: Q_tau_combined
+  partial_controls:
+    - stellar_mass_msun
+    - half_light_radius_pc
+  outputs:
+    structural_correlations: outputs/tables/lvdb_dwarf_only_structural_tau_correlations.csv
+    partial_correlations: outputs/tables/lvdb_dwarf_only_partial_tau_correlations.csv
+
+baseline_comparison:
+  enabled: true
+  output_table: outputs/tables/lvdb_dwarf_only_baseline_vs_tau_models.csv
+
+threshold_analysis:
+  enabled: true
+  primary_family: dynamical_compactness
+  primary_tau: Q_tau_dyn
+  candidate_percentiles: [10, 25, 33, 50]
+  rolling_window: 15
+  output_table: outputs/tables/tau_threshold_tests.csv
+
+diversity_analysis:
+  enabled: true
+  mass_match_tolerance_dex: 0.25
+  luminosity_match_tolerance_dex: 0.25
+  reconstruction_table: outputs/tables/per_galaxy_tau_reconstruction.csv
+  residuals_table: outputs/tables/dwarf_diversity_residuals.csv
+  models_table: outputs/tables/dwarf_diversity_tau_models.csv
+  pairs_table: outputs/tables/dwarf_diversity_matched_pairs.csv
+  pair_correlations_table: outputs/tables/dwarf_diversity_pair_correlations.csv
+  flags_table: outputs/tables/dwarf_diversity_anomaly_flags.csv
+
+nonkinematic_validation:
+  enabled: true
+  mass_match_tolerance_dex: 0.25
+  reconstruction_table: outputs/tables/per_galaxy_tau_reconstruction.csv
+  diversity_residuals_table: outputs/tables/dwarf_diversity_residuals.csv
+  residuals_table: outputs/tables/nonkinematic_residuals.csv
+  models_table: outputs/tables/nonkinematic_tau_models.csv
+  sfh_models_table: outputs/tables/sfh_tau_models.csv
+  pairs_table: outputs/tables/nonkinematic_matched_pairs.csv
+  pair_correlations_table: outputs/tables/nonkinematic_pair_correlations.csv
+
+anomaly_prediction:
+  enabled: true
+  top_k_values: [10, 20]
+  reconstruction_table: outputs/tables/per_galaxy_tau_reconstruction.csv
+  prediction_table: outputs/tables/anomaly_prediction_results.csv
+  enrichment_table: outputs/tables/tau_anomaly_enrichment.csv
+
+tau_dominance:
+  enabled: true
+  tau_dominated_threshold: 0.90
+  extreme_tau_threshold: 0.99
+  high_tau_to_stellar_threshold: 100
+  extreme_tau_to_stellar_threshold: 1000
+  reconstruction_table: outputs/tables/per_galaxy_tau_reconstruction.csv
+  summary_table: outputs/tables/tau_dominance_summary.csv
+  population_tests_table: outputs/tables/tau_dominant_population_tests.csv
+  anomaly_links_table: outputs/tables/tau_dominant_anomaly_links.csv
+
+tau_reconstruction:
+  enabled: true
+  wolf_factor: 580
+  G_pc_msun_kms2: 4.30091e-3
+  top_n: 20
+  per_galaxy_table: outputs/tables/per_galaxy_tau_reconstruction.csv
+  correlation_table: outputs/tables/tau_reconstruction_correlations.csv
+  dominant_table: outputs/tables/tau_dominant_dwarfs.csv
+
+mass_discrepancy:
+  enabled: true
+  wolf_factor: 580
+  include_environment: true
+  output_table: outputs/tables/mass_discrepancy_results.csv
+
+null_tests:
+  enabled: true
+  n_iterations: 1000
+  random_seed: 42
+  primary_family: dynamical_compactness
+  primary_proxy: log_Q_tau_dyn
+  shuffle_table: outputs/tables/null_shuffle_tau_results.csv
+  random_proxy_table: outputs/tables/null_random_proxy_results.csv
+  dimensional_table: outputs/tables/dimensional_control_results.csv
+
+residual_analysis:
+  enabled: false
+
+population_analysis:
+  enabled: false
+
+environment_analysis:
+  enabled: false
+
+orbit_analysis:
+  enabled: false
+
+orbit_robustness:
+  enabled: false
+
+replication:
+  enabled: true
+  reference_results_csv: outputs/tables/baseline_vs_tau_models.csv
+  unfiltered_baseline_csv: outputs/tables/lvdb_baseline_vs_tau_models.csv
+  primary_proxy: log_Q_tau_dyn
+  primary_family: dynamical_compactness
+  strong_threshold: -10
+  output_table: outputs/tables/replication_summary.csv
+  dwarf_only_output_table: outputs/tables/lvdb_dwarf_only_replication_summary.csv

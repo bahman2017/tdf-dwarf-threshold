@@ -1,0 +1,6 @@
+tau_proxy,structural_variable,controls,pearson_r,pearson_p,spearman_r,spearman_p,n
+Q_tau_combined,metallicity_feh,"stellar_mass_msun,half_light_radius_pc",0.013166583933957648,0.9071275272407953,-0.25092592592592594,0.02385147216465093,81
+Q_tau_combined,luminosity_lsun,"stellar_mass_msun,half_light_radius_pc",-0.02715465812950455,0.8098358967171657,0.3875801804596135,0.0003504815218262911,81
+Q_tau_combined,stellar_mass_msun,half_light_radius_pc,0.5944661743498248,4.882897425176163e-09,0.3993450767841012,0.0002214921493034706,81
+Q_tau_combined,velocity_dispersion_kms,"stellar_mass_msun,half_light_radius_pc",0.6841844104350112,1.9085277721689664e-12,0.19028906955736222,0.08883630920311042,81
+Q_tau_combined,half_light_radius_pc,stellar_mass_msun,-0.38088111010498515,0.00045173135432152424,-0.8469286359530261,2.2382428703884522e-23,81
